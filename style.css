@@ -1,0 +1,154 @@
+:root {
+ --text: black;
+ --buttons: #596D48;
+ --background: rgb(253, 253, 253);
+ --textRev: white;
+}
+
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+main { 
+ height: 100vh;
+ width: 100vw;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ background-color: var(--background);
+ font-family: Arial, Helvetica, sans-serif
+}
+
+.container-images{
+height: 100%;
+width: 30%;
+background-position: center;
+background-image: url(assets/folhas.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-direction: column;
+padding-top: 200px;
+padding-bottom: 1rem;
+}
+
+.container-images p, a {
+ color: white;
+}
+
+.container-images > div {
+ height: 150px;
+ width: 100%;
+ background-color: rgba(0, 0, 0, 0.7);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 5%;
+ font-size: 6rem
+}
+
+.container-images > div img{
+ height: 80%;
+
+}
+
+.container-form {
+ height: 100vh;
+ width: 70%;
+ display: flex;
+ align-items: center;
+ flex-direction: column;
+}
+
+.container-form > div { 
+ width: 100%;
+ height: 30%;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 2rem;
+ line-height: 3rem;
+}
+
+.container-form form {
+ width: 100%;
+ height: 50%;
+ background-color: rgb(255, 255, 255);
+ display: grid;
+ grid-template-columns: repeat(2, 30%);
+ grid-template-rows: repeat(5, 1fr);
+ gap: 10%;
+ padding: 1rem;
+ padding-left: 4rem;
+ box-shadow: 2px 2px 8px  #000;
+}
+
+.container-form h1 {
+grid-column: span 2;
+margin-top: 20px;
+}
+
+.container-inputs {
+ width: 100%;
+ display: flex;
+ justify-content: center;
+ flex-direction: column;
+}
+
+.container-inputs input {
+ height: 2rem;
+ border: 1px solid rgb(206, 204, 204);
+ border-radius: 8px;
+ font-size: 1.5rem;
+ transition: 0.3s ease
+}
+
+.container-inputs input:hover {
+ border: 1px solid black
+}
+
+#password, #conPassword {
+border: 1px solid red
+}
+
+.container-inputs > label {
+ font-size: 1rem;
+}
+
+#buttonSubmit {
+ position: relative;
+ top: 110px;
+ height: 50px;
+ width: 200px;
+ background-color: var(--buttons);
+ border: none;
+ color: var(--textRev);
+ font-size: 1rem;
+border-radius: 8px;
+box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+transition: 0.3s ease
+}
+
+#buttonSubmit:hover {
+ transform: scale(1.1)
+}
+
+.containerLink {
+ position: relative;
+ top: 160px;
+ right: 545px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 5px
+}
+
+.containerLink a {
+    text-decoration: none;
+ color: var(--buttons)
+}
